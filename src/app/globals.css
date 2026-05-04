@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Palette */
+    --color-bone:       #F5F2EE;   /* page background          */
+    --color-parchment:  #EDE9E3;   /* card / surface           */
+    --color-border:     #D8D3CB;   /* 1px borders              */
+    --color-charcoal:   #2C2C2C;   /* primary text             */
+    --color-muted:      #7A7570;   /* secondary text           */
+    --color-accent:     #8B7355;   /* warm bronze accent       */
+    --color-accent-lt:  #C4A882;   /* light accent             */
+
+    /* Typography */
+    --font-serif:  'Cormorant Garamond', Georgia, serif;
+    --font-sans:   'Jost', sans-serif;
+  }
+
+  body {
+    background-color: var(--color-bone);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-weight: 300;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+}
